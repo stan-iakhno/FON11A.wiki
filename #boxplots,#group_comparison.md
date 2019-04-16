@@ -28,9 +28,13 @@ pl01 <- ggplot(melt_df3,aes(x=day,y=value,fill=diet)) +
   
 
 
-pl01+theme(legend.position = c(0.9, 0.18))+ theme(legend.background = element_rect(fill="lightblue",
-                                                                                   size=0.5, linetype="solid", 
-                                                                                   colour ="darkblue"))
+pl01+theme(legend.position = c(0.915, 0.155))+ 
+  theme(legend.background = element_rect(fill="lightgrey",
+                                         size=0.5, 
+                                         linetype="solid",
+                                         colour ="white")) + 
+  theme(legend.title = element_blank())
+
 ##########save
 ggsave("name.png",device = "png", plot = pl01, dpi = "retina", width = 25, height = 13, units = "cm")
 
