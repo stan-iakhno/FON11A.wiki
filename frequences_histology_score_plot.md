@@ -50,11 +50,19 @@ ggplot(FT2, aes(x=variable, y=Freq, fill=histology_score))+
 
 
 
-### ## # #ALTERNATIVE ORDER
+# ALTERNATIVE ORDER
+FT$variable
+ft<-FT
 ft$variable <- as.character(ft$variable)
 ft$variable<- factor(ft$variable, levels=unique(ft$variable))
-ft$variable <- factor(ft$variable, levels=c("diagnose","LP_eosinophils","LP_lymphocytes_&_plasma cells","LP_macrophages", "LP_neutrophils","crypt_abscess","intra-epithelial_lymphocytes"
-))
+ft$variable <- factor(ft$variable, levels=c("diagnose",
+                                            "LP_eosinophils",
+                                            "LP_lymphocytes_&_plasma cells",
+                                            "LP_macrophages", 
+                                            "LP_neutrophils",
+                                            "crypt_abscess",
+                                            "intra-epithelial_lymphocytes",
+                                            "epithelial_damage"))
 
 
 ft$variable
@@ -66,3 +74,5 @@ ggplot(ft, aes(x=variable, y=Freq, fill=value))+
   coord_flip()+
   labs(y = "Frequency", x="Histology analysis")+
   theme_minimal()
+
+
