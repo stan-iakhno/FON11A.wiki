@@ -1,3 +1,4 @@
+```
 df<-fon11_TSC_All
 df$diet<-factor(df$diet,levels=c(0,1,2), labels = c("baseline","ctrl","yeast"))
 df2<-cbind.data.frame(df$sl_day,df$diet,df$tsc_jej_log,df$tsc_ile_log,df$tsc_cec_log,df$tsc_col_log)
@@ -54,4 +55,4 @@ pl <- ggplot(df,aes(x=sl_day,y=df$tsc_jej_log,color=diet,group=diet)) +
 pl
 ##########
 m<-df[(df$diet == "ctrl" & df$sl_day == "2"),]
-##########
+```
