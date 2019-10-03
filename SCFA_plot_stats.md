@@ -1,3 +1,4 @@
+```
 library(ggplot2)
 library(phyloseq)
 library(reshape2)
@@ -60,3 +61,4 @@ pl02 <- pl02 + theme(legend.title = element_text(hjust = 0.5)) + theme(legend.po
 pl02
 > ########save
   ggsave("plot2.png",device = "png", plot = pl02, dpi = "retina", width = 6, height = 15, units = "cm")
+```
