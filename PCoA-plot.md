@@ -1,3 +1,4 @@
+```
 ps.tree <- merge_phyloseq(ps, fitGTR2$tree)
 ps<- ps.tree
 saveRDS(ps, "LULU.with.tree.rds")
@@ -48,3 +49,4 @@ pl
 ggsave("pcoa.png",
        device = "png", 
        plot = pl, dpi = "retina", width = 15, height = 10, units = "cm")
+```
