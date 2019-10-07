@@ -7,6 +7,9 @@
 #Adjusted R-squared:  0.5229 
 #F-statistic: 34.97 on 1 and 30 DF,  p-value: 1.776e-06
 
+
+library(readxl)
+
 #fetches the data from an excel file
 butyrate_CD<-
   read_xlsx("C:/Users/stia/OneDrive - Norwegian University of Life Sciences/FOODSofNORWAY/FON_011/FON_011a/1_Manuscript/Caroline_fon11a/butyrate-CD.xlsx")
