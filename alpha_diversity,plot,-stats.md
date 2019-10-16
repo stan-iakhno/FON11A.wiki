@@ -1,3 +1,4 @@
+```
 library(phyloseq)
 ps<- ps.lulu
 rm(ps.lulu)
@@ -75,3 +76,4 @@ s_stat
 wilcox.test(s_stat$value ~ s_stat$samp_day,
             paired = F, 
             conf.int=T)
+```
