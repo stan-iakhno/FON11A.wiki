@@ -5,7 +5,20 @@
 # above bacterial abundance, 16S amplicon richness measured with 
 # 16S rRNA gene sequencing, and colonic butyrate measured by gas chromatography
 # NB! it ouputs no arrow labels. For a reason though. They are the following:
-# 
+# lm(formula = Copy_of_butyrate_CD$CD ~ Copy_of_butyrate_CD$butyrate + 
+#    Copy_of_butyrate_CD$Richness + Copy_of_butyrate_CD$Spirochaet.)
+#
+#                                 Estimate Std. Error t value Pr(>|t|)    
+#(Intercept)                     4.336e+02  6.793e+01   6.382 6.59e-07 ***
+#Copy_of_butyrate_CD$butyrate    6.327e+00  2.111e+00   2.996 0.005669 ** 
+#Copy_of_butyrate_CD$Richness    1.979e-01  9.418e-02   2.101 0.044741 *  
+#Copy_of_butyrate_CD$Spirochaet. 2.550e+04  5.920e+03   4.307 0.000183 ***
+#---
+#Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+#Residual standard error: 48.53 on 28 degrees of freedom
+#Multiple R-squared:  0.6817,	Adjusted R-squared:  0.6476 
+#F-statistic: 19.99 on 3 and 28 DF,  p-value: 3.988e-07
  
 library(ggplot2)
 library(readxl)
