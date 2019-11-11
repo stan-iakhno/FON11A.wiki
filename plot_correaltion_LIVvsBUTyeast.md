@@ -6,6 +6,9 @@
 # butyrate_CD$butyrate  0.06294    0.01914   3.288  0.00539 ** 
 # Residual standard error: 0.2633 on 14 degrees of freedom
 # Adjusted R-squared:  0.3954 
+install.packages("readxl")
+library(readxl)
+
 
 #fetches the data from an excel file
 butyrate_CD<-
