@@ -7,6 +7,8 @@
 #  butyrate_CD$butyrate 0.045983   0.005872    7.83  1.76e-06 *** 
 #  Adjusted R-squared:  0.80 at 14 DF
 
+install.packages("readxl")
+library(readxl)
 
 #fetches the data from an excel file
 butyrate_CD<-
